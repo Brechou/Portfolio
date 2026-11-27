@@ -135,7 +135,7 @@ const technologies = [
   min-height: min(760px, calc(100vh - 5rem));
   align-items: center;
   background-color: #0f1720;
-  background-position: center;
+  background-position: center 20%;
   background-size: cover;
   isolation: isolate;
   padding: 5rem 1.5rem;

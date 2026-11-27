@@ -18,9 +18,9 @@ const contactMethods = [
   },
   {
     name: 'Email',
-    detail: 'lazarelokonon2@gmail.com',
+    detail: 'bretonlokonon85@gmail.com',
     description: 'Pour une prise de contact ou une proposition détaillée.',
-    href: 'mailto:lazarelokonon2@gmail.com',
+    href: 'mailto:bretonlokonon85@gmail.com',
     icon: 'mail',
     external: false,
   },
